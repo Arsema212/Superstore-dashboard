@@ -128,21 +128,21 @@ fig_scatter = px.scatter(
 tab1, tab2, tab3, tab4 = st.tabs(["Overview", "Trends", "Geography", "Products"])
 
 with tab1:
-    st.subheader("📊 Region Sales")
+    st.subheader("Region Sales")
     st.plotly_chart(fig_region, key="region")
 
 with tab2:
-    st.subheader("📈 Monthly Sales Trend")
+    st.subheader("Monthly Sales Trend")
     st.plotly_chart(fig_trend, key="trend")
 
 with tab3:
-    st.subheader("🌍 Sales by State")
+    st.subheader("Sales by State")
     st.plotly_chart(fig_state, key="state")
 
 with tab4:
-    st.subheader("🛒 Top Products & Profit vs Sales")
+    st.subheader("Top Products & Profit vs Sales")
     st.plotly_chart(fig_products, key="products")
     st.plotly_chart(fig_scatter, key="scatter")
 
 st.markdown("---")
-st.markdown("📌 Built with ❤️ by Arse | Data Analysis Portfolio Project")
+st.markdown("📌 Built by Arsema")
